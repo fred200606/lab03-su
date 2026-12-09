@@ -5,14 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Healthy-Puffs</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="style.css" rel="stylesheet">
 </head>
 <body>
 
-    <h1>Healthy-Puffs: A Vape-Free Habit Substitute</h1>
   <!-- 5. Dark navbar, collapses on phones -->
-  <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+  <nav class="navbar navbar-expand-lg sticky-top" data-bs-theme="dark">
     <div class="container">
-      <a class="navbar-brand" href="#home">Hinga Muna</a>
+      <a class="navbar-brand" href="#home">Healthy-Puffs</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -27,50 +27,90 @@
   </nav>
 
   <!-- 6. Hero section -->
-  <header id="home" class="bg-light text-center py-5">
+  <header id="home" class="hero py-5">
     <div class="container">
-      <h1 class="display-5 fw-bold">Breathe first.</h1>
-      <p class="lead">A pocket breathing tool with no heat, vapor or nicotine.</p>
-      <a href="#about" class="btn btn-primary">Learn More</a>
+      <div class="row align-items-center g-4 text-center text-lg-start">
+        <div class="col-12 col-lg-7">
+          <h1>Breathe first.</h1>
+          <p class="lead my-4">A pocket breathing tool with no heat, vapor or nicotine.</p>
+          <a href="#products" class="btn btn-primary">Shop the Kits</a>
+        </div>
+        <div class="col-12 col-lg-5">
+          <img src="mascot.jpeg" class="mascot" alt="Puffy, the Healthy-Puffs mascot, taking a slow breath">
+          <p class="mt-3 mb-0 text-center fw-bold">Meet Puffy</p>
+        </div>
+      </div>
     </div>
   </header>
 
-  <!-- 7. Three cards -->
-  <main id="about" class="container py-5">
-    <div class="row g-4">
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="card h-100">
-          <div class="card-body">
-            <h5 class="card-title">Starter Kit</h5>
-            <p class="card-text">Breathing tube, mouthpiece and cleaning brush.</p>
-            <p class="fw-bold">₱199</p>
+  <main>
+    <!-- 7. Three cards -->
+    <section id="products" class="container py-5">
+      <h2 class="text-center mb-5">Choose your kit</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card product-card h-100">
+            <img src="starter-kit.jpeg" class="card-img-top" alt="Healthy-Puffs Starter Kit">
+            <div class="card-body p-4">
+              <h3 class="card-title h4">Starter Kit</h3>
+              <p class="card-text">Breathing tube, mouthpiece and cleaning brush.</p>
+              <p class="price mb-0">₱199</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card product-card h-100">
+            <img src="complete-kit.jpeg" class="card-img-top" alt="Healthy-Puffs Complete Kit">
+            <div class="card-body p-4">
+              <h3 class="card-title h4">Complete Kit</h3>
+              <p class="card-text">Starter Kit plus a mint tin and craving card.</p>
+              <p class="price mb-0">₱299</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card product-card h-100">
+            <img src="refill.jpeg" class="card-img-top" alt="Healthy-Puffs Refill Pack">
+            <div class="card-body p-4">
+              <h3 class="card-title h4">Refill Pack</h3>
+              <p class="card-text">Spare mouthpiece and sugar-free mints.</p>
+              <p class="price mb-0">₱99</p>
+            </div>
           </div>
         </div>
       </div>
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="card h-100">
-          <div class="card-body">
-            <h5 class="card-title">Complete Kit</h5>
-            <p class="card-text">Starter Kit plus a mint tin and craving card.</p>
-            <p class="fw-bold">₱299</p>
-          </div>
+    </section>
+
+    <section id="about" class="bg-white py-5">
+      <div class="container text-center">
+        <h2 class="mb-3">When a craving hits</h2>
+        <p class="mb-5">Healthy-Puffs keeps your hands and mouth busy with nothing but air.</p>
+        <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <span class="step mb-3">1</span>
+          <h3 class="h5">Pause</h3>
+          <p class="mb-0">Notice the urge before you act on it.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <span class="step mb-3">2</span>
+          <h3 class="h5">Breathe</h3>
+          <p class="mb-0">Take a few slow draws of plain air.</p>
+        </div>
+        <div class="col-12 col-md-4">
+          <span class="step mb-3">3</span>
+          <h3 class="h5">Move on</h3>
+          <p class="mb-0">Let the moment pass and carry on with your day.</p>
+        </div>
         </div>
       </div>
-      <div class="col-12 col-md-6 col-lg-4">
-        <div class="card h-100">
-          <div class="card-body">
-            <h5 class="card-title">Refill Pack</h5>
-            <p class="card-text">Spare mouthpiece and sugar-free mints.</p>
-            <p class="fw-bold">₱99</p>
-          </div>
-        </div>
-      </div>
-    </div>
+    </section>
   </main>
 
-  <footer id="contact" class="bg-dark text-white text-center py-3">
-    Group 3 - Hinga Muna | 2026
-    Contact: sutesting@yahoo.com
+  <footer id="contact" class="text-center py-4">
+    <div class="container">
+      <p class="mb-1">Contact: sutesting@example.com</p>
+      <small>For adults. Healthy-Puffs is not a medicine and is not proven to help you quit.</small>
+    </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
